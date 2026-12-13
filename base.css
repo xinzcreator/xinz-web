@@ -1,0 +1,21 @@
+@font-face{font-family:M;src:url(m.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:M;src:url(ml.woff2);font-weight:200 800;unicode-range:U+0000-00FF;font-display:swap}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+body{font:500 clamp(16px,1.22vw,24px)/1.45 M,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+a,button,summary{color:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
+button{font:inherit;background:none;border:0;padding:0}
+a,button{display:inline-flex;align-items:center;min-height:44px}
+a:hover{text-decoration:underline;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #f46b30;outline-offset:3px}
+img,svg,video{display:block;width:100%}
+summary{padding:1em 0}
+details p{max-width:52ch;padding:0 0 1.4em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+html{font-kerning:normal}
+body{overflow-wrap:break-word}
+h1,h2,h3{font-kerning:normal;text-wrap:balance}
+button,a,summary{font-kerning:normal}
+:focus-visible{outline-offset:3px;outline:3px solid currentColor}
+@media (prefers-reduced-motion:no-preference){html:focus-within{scroll-behavior:auto}}
